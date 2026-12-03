@@ -2865,3 +2865,43 @@ body > #mkpol-raiz nav a {
   align-items: center !important;
   min-height: 44px !important;
 }
+
+/* Pie legal en teléfono: rejilla de 2 columnas parejas en vez de filas
+   centradas de largo distinto. "Políticas y avisos legales" (data-mkpol=todo)
+   va arriba a lo ancho, como título del grupo. */
+@media (max-width: 600px) {
+  body > #mkpol-raiz nav {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0 12px !important;
+    max-width: 420px !important;
+    margin: 0 auto 14px !important;
+    text-align: start !important;
+  }
+  body > #mkpol-raiz nav a {
+    justify-content: flex-start !important;
+    min-height: var(--toque) !important;
+    padding: 6px 2px !important;
+    border-top: 1px solid var(--linea) !important;
+    color: var(--texto-suave) !important;
+    text-decoration: none !important;
+    font-size: 15px !important;
+    line-height: 1.25 !important;
+  }
+  body > #mkpol-raiz nav a[data-mkpol="todo"] {
+    grid-column: 1 / -1 !important;
+    justify-content: center !important;
+    border-top: 0 !important;
+    color: var(--acento) !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+  }
+  /* si el último enlace queda solo en su fila, que use todo el ancho */
+  body > #mkpol-raiz nav a:last-child:nth-child(even) {
+    grid-column: 1 / -1 !important;
+  }
+  body > #mkpol-raiz nav a:focus-visible {
+    outline: 2px solid var(--foco) !important;
+    outline-offset: 2px !important;
+  }
+}
