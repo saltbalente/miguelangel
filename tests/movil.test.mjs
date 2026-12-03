@@ -3,7 +3,7 @@
  *
  * Qué miran: index.html y assets/css/style.css tal como están en el repo.
  * Alcance: el CSS de la hoja propia (assets/css/style.css) y el HTML de la página.
- *   El kit de llamada (.mk-call) viene inline dentro de index.html y NO se evalúa aquí.
+ *   El sitio ya no trae el kit de llamada: todos los botones de contacto van a WhatsApp.
  *
  * Cómo se corren:
  *   npm test            (o: node --test tests/)
