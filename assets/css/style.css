@@ -2141,10 +2141,7 @@ h1.title {
   display: none;
 }
 
-.header-linea-2 .elementor-button,
-.header-linea-2 .mk-call,
-.mk-call-slot .mk-call,
-#header .mk-call {
+.header-linea-2 .elementor-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -2166,9 +2163,15 @@ h1.title {
   white-space: normal;
 }
 
-/* La llamada dentro del contenido también es un botón de 48 px, no un texto
-   amarillo de 30 px: el HTML heredado traía `color:#FF0; font-size:30px`. */
-#content-wrapper .mk-call:not(.whatsapp-btn) {
+/* Botón de WhatsApp a lo ancho dentro del contenido (cabecera, mitad y final):
+   48 px de alto, centrado y sin pasar de 22 rem en pantallas anchas. */
+.wa-slot {
+  display: flex;
+  justify-content: center;
+  padding: clamp(0.75rem, 3vw, 1.25rem) var(--aire-x);
+}
+
+.wa-cta {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -2179,20 +2182,22 @@ h1.title {
   margin: 0 auto;
   padding: 0.7rem 1.1rem;
   border-radius: 999px;
-  color: #14100a !important;
   font-size: clamp(1rem, 4vw, 1.15rem) !important;
   font-weight: 700 !important;
   line-height: 1.2;
   text-align: center;
   text-decoration: none;
-  background: linear-gradient(135deg, var(--acento), var(--acento-2));
-  box-shadow: 0 6px 16px rgba(212, 175, 55, 0.22);
+}
+
+.wa-ico {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
 }
 
 /* WhatsApp: verde de marca, con el texto oscuro para que se lea (AA). */
 .whatsapp-btn,
-.whatsapp-boton,
-.whatsapp-btn.mk-call {
+.whatsapp-boton {
   color: #08210f !important;
 }
 
@@ -2552,21 +2557,8 @@ input[type='submit'] {
 .whatsapp-btn,
 .whatsapp-boton,
 .contact-btn,
-.mk-call,
 .elementor-button {
   font-size: clamp(1rem, 2.6vw, 1.05rem);
-}
-
-/* La etiqueta diminuta que el kit de llamada pinta bajo el texto (0,52 em,
-   versalitas) no se lee en un teléfono: sobra. */
-/* El kit de llamada pinta capas decorativas dentro del botón (una etiqueta en
-   versalitas de 8 px, una flecha y un punto). En un teléfono no se leen y la
-   etiqueta se sale del botón, así que se apagan por su variable: es la única
-   forma de ganarle a las reglas !important que trae el propio kit. */
-.mk-call {
-  --mk-call-t2: none !important;
-  --mk-call-arr: none !important;
-  --mk-call-dot: none !important;
 }
 
 /* El toque se nota: un destello dorado corto en vez del gris de Android. */
@@ -2632,7 +2624,6 @@ li {
   white-space: nowrap;
 }
 
-.contact-buttons-container .contact-btn .mk-call-svg,
 .contact-buttons-container .contact-btn svg {
   flex: 0 0 auto;
   width: 22px;

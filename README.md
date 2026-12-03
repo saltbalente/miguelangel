@@ -49,11 +49,9 @@ El sitio está optimizado para leerse y usarse con una mano desde un teléfono d
   `env(safe-area-inset-top)`). Es el `h1` de la página: el `h1` que traía el
   HTML original estaba dentro de la cabecera vieja, que quedaba oculta, así que
   la página no tenía título visible.
-- **Los dos botones de la barra fija dicen lo que hacen**: «Llamar ahora»
-  (`tel:`) y «WhatsApp» (`wa.me`). Antes el de WhatsApp también marcaba por
-  teléfono. El texto va a 16 px como mínimo.
-- **Sin micro-etiquetas de 8 px** dentro de los botones del kit de llamada: no
-  se leían y se salían del botón.
+- **Todos los botones de contacto abren WhatsApp** (`wa.me`). Se quitó el kit
+  externo de llamadas (`call-boton.js` y sus estilos) que convertía los enlaces
+  en `tel:`; la barra fija de abajo deja un solo botón de WhatsApp a lo ancho.
 - **Detalles táctiles**: destello dorado en vez del gris de Android al tocar,
   `scroll-margin-top` para que los enlaces internos no queden debajo de la barra
   pegada y `text-wrap: balance/pretty` para que los títulos no partan una palabra
@@ -142,7 +140,7 @@ npm run dev
 - 📱 **Totalmente Responsivo**: Optimizado para móviles, tablets y desktop
 - ⚡ **Carga Rápida**: HTML puro sin dependencias pesadas
 - 🎨 **Diseño Moderno**: Interfaz atractiva y profesional
-- 📞 **Botones de Contacto**: WhatsApp y llamada directa
+- 💬 **Botones de contacto**: todos abren WhatsApp
 - 🔍 **SEO Optimizado**: Meta tags y estructura semántica
 
 ## Contacto
