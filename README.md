@@ -51,7 +51,9 @@ El sitio está optimizado para leerse y usarse con una mano desde un teléfono d
   la página no tenía título visible.
 - **Todos los botones de contacto abren WhatsApp** (`wa.me`). Se quitó el kit
   externo de llamadas (`call-boton.js` y sus estilos) que convertía los enlaces
-  en `tel:`; la barra fija de abajo deja un solo botón de WhatsApp a lo ancho.
+  en `tel:`; la barra fija de abajo deja un solo botón de WhatsApp a lo ancho,
+  verde y animado (se queda quieto con «reducir movimiento»). La única llamada
+  directa es el botón «Llamar» de la barra de arriba (`tel:+19498917311`).
 - **Detalles táctiles**: destello dorado en vez del gris de Android al tocar,
   `scroll-margin-top` para que los enlaces internos no queden debajo de la barra
   pegada y `text-wrap: balance/pretty` para que los títulos no partan una palabra
