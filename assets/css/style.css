@@ -2615,7 +2615,8 @@ li {
   width: 100%;
   max-width: 100%;
   transform: none;
-  z-index: 2147483000;
+  /* debajo del chat con IA (wa-chat-host, z 2147482000): el chat abierto la cubre */
+  z-index: 2147481000;
   margin: 0;
   padding: 0.5rem var(--aire-x) calc(0.5rem + env(safe-area-inset-bottom, 0px));
   background: rgba(11, 10, 16, 0.94);
