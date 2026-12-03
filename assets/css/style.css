@@ -2846,3 +2846,22 @@ textarea:focus-visible,
     margin-bottom: 0;
   }
 }
+
+/* ---------- Pie legal que inyecta wa-tracker.js (#mkpol-raiz) ----------
+   El último bloque de Blogger (.one-half) flota a lo ancho; sin "clear" el
+   pie se acomodaba a su lado con 0 px y los enlaces salían cortados a la
+   derecha. Sus reglas van con !important, por eso estas también y con más
+   especificidad (body > #id). El padding de abajo deja que el texto final
+   suba por encima del botón redondo del chat. */
+body > #mkpol-raiz {
+  clear: both !important;
+  padding-bottom: calc(22px + 72px) !important;
+}
+body > #mkpol-raiz nav {
+  width: 100% !important;
+}
+body > #mkpol-raiz nav a {
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 44px !important;
+}
