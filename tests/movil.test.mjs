@@ -789,6 +789,10 @@ test('no se perdió ninguna imagen del sitio (guarda)', () => {
     'assets/images/whatsapp-testi3.jpg',
     'assets/images/whatsapp-testi4.jpg',
     'assets/images/whatsapp-testi5.jpg',
+    'assets/images/whatsapp-testi6.jpg',
+    'assets/images/whatsapp-testi7.jpg',
+    'assets/images/whatsapp-testi8.jpg',
+    'assets/images/whatsapp-testi9.jpg',
     'assets/images/whatsapp.jpg',
     'assets/images/white-what.png',
   ];
